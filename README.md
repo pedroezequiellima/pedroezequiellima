@@ -1,10 +1,18 @@
 # 🛡️ Pedro Ezequiel
 
-**Software Engineer | Focused on Cybersecurity, AppSec & DevSecOps**
+**Engenharia de Software | Python | DevOps | Estudante de Cibersegurança**
 
-Graduando em **Engenharia de Software (UNINTER)** com sólida vivência em desenvolvimento de software e infraestrutura. Atuo na convergência entre desenvolvimento seguro e operações resilientes, utilizando **Python** como principal linguagem para automação, análise de segurança e ferramentas defensivas/ofensivas. 
+Estudante de Engenharia de Software (UNINTER) com formação técnica em Desenvolvimento de Sistemas. Tenho experiência prática em projetos de software, automação com Python, containers e administração Linux.
 
-Meu foco é aplicar a mentalidade **Shift-Left Security**: integrar segurança desde as primeiras etapas do ciclo de vida do software (S-SDLC), mitigação de vulnerabilidades (OWASP Top 10), segurança em containers e automação de pipelines CI/CD seguros.
+Venho expandindo meus conhecimentos em Cibersegurança por meio de laboratórios práticos e certificações, estudando análise de logs, resposta a incidentes, vulnerabilidades web e segurança no ciclo de desenvolvimento. Busco oportunidades para evoluir na área de tecnologia, aplicando minha base de código e infraestrutura para construir soluções mais seguras.
+
+----
+
+**Software Engineering Student | Python | Linux | DevOps & Cybersecurity**
+
+Software Engineering undergraduate (UNINTER) with a technical background in Systems Development and hands-on experience in programming, Linux environments, and DevOps practices. I use Python as my primary language for building applications, automation scripts, and utility tools.
+
+Currently expanding my studies and hands-on labs into Cybersecurity—focusing on digital forensics, log analysis, defensive security, and secure software development—to combine my engineering foundation with system protection.
 
 ---
 
