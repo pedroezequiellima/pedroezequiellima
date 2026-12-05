@@ -2,7 +2,7 @@
 
 **Engenharia de Software | Python | DevOps | Estudante de Cibersegurança**
 
-Estudante de Engenharia de Software (UNINTER) com formação técnica em Desenvolvimento de Sistemas. Tenho experiência prática em projetos de software, automação com Python, containers e administração Linux.
+Estudante de Engenharia de Software com formação técnica em Desenvolvimento de Sistemas. Tenho experiência prática em projetos de software, automação com Python, containers e administração Linux.
 
 Venho expandindo meus conhecimentos em Cibersegurança por meio de laboratórios práticos e certificações, estudando análise de logs, resposta a incidentes, vulnerabilidades web e segurança no ciclo de desenvolvimento. Busco oportunidades para evoluir na área de tecnologia, aplicando minha base de código e infraestrutura para construir soluções mais seguras.
 
@@ -10,7 +10,7 @@ Venho expandindo meus conhecimentos em Cibersegurança por meio de laboratórios
 
 **Software Engineering Student | Python | Linux | DevOps & Cybersecurity**
 
-Software Engineering undergraduate (UNINTER) with a technical background in Systems Development and hands-on experience in programming, Linux environments, and DevOps practices. I use Python as my primary language for building applications, automation scripts, and utility tools.
+Software Engineering undergraduate with a technical background in Systems Development and hands-on experience in programming, Linux environments, and DevOps practices. I use Python as my primary language for building applications, automation scripts, and utility tools.
 
 Currently expanding my studies and hands-on labs into Cybersecurity—focusing on digital forensics, log analysis, defensive security, and secure software development—to combine my engineering foundation with system protection.
 
