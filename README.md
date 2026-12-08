@@ -75,8 +75,3 @@ Currently expanding my studies and hands-on labs into Cybersecurity—focusing o
 - **[DevOps Docker Labs](https://github.com/pedroezequiellima/devops-docker-labs):** Laboratórios práticos de containerização, redes de containers, persistência de volumes e boas práticas de isolamento de processos.
 
 ---
-
-### 🎯 Foco de Estudo & Aperfeiçoamento Contínuo
-- **Application Security:** Boas práticas de codificação segura (Secure Coding), mitigação de falhas da OWASP Top 10 e modelagem de ameaças.
-- **DevSecOps:** Integração de ferramentas SAST, DAST e verificação de dependências/containers em pipelines de CI/CD.
-- **Governança & Risco:** Alinhamento de padrões de segurança e conformidade aos requisitos de negócio.
